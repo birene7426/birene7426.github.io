@@ -2,7 +2,7 @@
 
 Welcome to my cozy corner on the internet 🌐 — a **simple yet stylish portfolio site** built with nothing but **HTML + CSS** (no fancy JavaScript here, just pure vibes ✨).
 
-![screenshot](https://via.placeholder.com/800x400?text=Portfolio+Preview)
+![screenshot](https://placehold.co/600x400/blue/white?text=Portfolio+Preview)
 
 ## 💡 About This Project
 This is my personal portfolio website where I showcase:
