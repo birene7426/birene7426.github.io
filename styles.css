@@ -1,8 +1,11 @@
+/* Theme-aware minimal stylesheet
+   Switch themes by changing <body class="theme-blue|theme-olive|theme-rose"> */
+
 :root {
     --bg: #f9fafb;
     --card: #ffffff;
-    --accent: #2563eb; /* a modern soft blue */
-    --accent-light: #dbeafe;
+    --accent: #2563eb; /* overridden by theme classes */
+    --accent-light: #dbeafe; /* overridden by theme classes */
     --text: #1f2937;
     --muted: #6b7280;
     --maxw: 900px;
@@ -19,6 +22,34 @@
         sans-serif;
 }
 
+/* --- Theme variants (no JS required) --- */
+/* Default: Blue (also set body to theme-blue in HTML) */
+.theme-blue {
+    --accent: #2563eb;
+    --accent-light: #dbeafe;
+    --accent-strong: #1e40af;
+    --shadow-accent: rgba(37, 99, 235, 0.15);
+}
+
+/* Olive — calm, warm, subtle */
+.theme-olive {
+    --accent: #3f6212;
+    --accent-light: #ecf6d9;
+    --accent-strong: #27400a;
+    --shadow-accent: rgba(63, 98, 18, 0.12);
+    --bg: #fbfdf6;
+}
+
+/* Soft Rose — friendly, modern */
+.theme-rose {
+    --accent: #be185d;
+    --accent-light: #ffe4f0;
+    --accent-strong: #9b1230;
+    --shadow-accent: rgba(190, 24, 93, 0.12);
+    --bg: #fff8fb;
+}
+
+/* Base layout */
 * {
     box-sizing: border-box;
 }
@@ -29,8 +60,12 @@ body {
     color: var(--text);
     line-height: 1.6;
     -webkit-font-smoothing: antialiased;
+    transition:
+        background 180ms ease,
+        color 180ms ease;
 }
 
+/* Container */
 .container {
     max-width: var(--maxw);
     margin: 0 auto;
@@ -54,7 +89,7 @@ body {
     object-fit: cover;
     border-radius: 999px;
     border: 3px solid #fff;
-    box-shadow: 0 6px 12px rgba(37, 99, 235, 0.15);
+    box-shadow: 0 6px 12px var(--shadow-accent);
 }
 
 /* Typography */
@@ -64,7 +99,7 @@ h1 {
     color: var(--accent);
 }
 h2 {
-    font-size: 1.2rem;
+    font-size: 1.15rem;
     margin-top: 24px;
     border-left: 4px solid var(--accent);
     padding-left: 8px;
@@ -79,6 +114,7 @@ h2 {
     font-size: 0.95rem;
 }
 
+/* Button */
 .btn {
     display: inline-block;
     margin-top: 8px;
@@ -88,22 +124,26 @@ h2 {
     background: var(--accent);
     color: #fff;
     font-weight: 600;
-    transition: background 0.2s ease;
+    transition:
+        background 0.15s ease,
+        transform 0.12s ease;
 }
 .btn:hover {
-    background: #1e40af;
+    background: var(--accent-strong);
+    transform: translateY(-1px);
 }
 
-/* Main content cards */
+/* Content cards */
 main > section {
     background: var(--card);
     padding: 20px;
     margin-top: 18px;
     border-radius: var(--radius);
     box-shadow: 0 6px 24px rgba(0, 0, 0, 0.03);
+    transition: box-shadow 120ms ease;
 }
 
-/* Skills list */
+/* Skills chips */
 .skills-list {
     display: flex;
     flex-wrap: wrap;
@@ -127,6 +167,33 @@ main > section {
     color: var(--muted);
     margin: 22px 0 60px;
     font-size: 0.9rem;
+}
+
+/* Interests chips */
+.interests-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.interests-list li {
+    background: var(--accent-light);
+    color: var(--accent);
+    padding: 8px 12px;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.interests-list li:hover {
+    background: var(--accent);
+    color: #fff;
 }
 
 /* Responsive */
