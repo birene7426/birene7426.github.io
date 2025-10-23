@@ -6,15 +6,15 @@ Welcome to my cozy corner on the internet 🌐 — a **simple yet stylish portfo
 
 ## 💡 About This Project
 This is my personal portfolio website where I showcase:
-- 🧑‍🎓 My **education** background  
-- 💼 My **experience** and achievements  
-- 🧰 My **skills** (library science, cataloguing, digitizing, and more!)  
-- 🎯 My **interests** beyond work  
+- 🧑‍🎓 My **education** background
+- 💼 My **experience** and achievements
+- 🧰 My **skills** (library science, cataloguing, digitizing, and more!)
+- 🎯 My **interests** beyond work
 
 All pulled together into a clean, professional one-page layout — perfect for anyone starting with web development or just wanting a neat online presence.
 
 ## 🚀 Live Demo
-👉 **[View on GitHub Pages](https://YOUR_USERNAME.github.io/portfolio/)** *(replace with your actual link!)*
+👉 **[View on GitHub Pages](https://github.com/birene7426/birene7426.github.io)**
 
 ## 🧱 Built With
 - 🖋️ **HTML5** — semantic and simple.
@@ -26,7 +26,7 @@ All pulled together into a clean, professional one-page layout — perfect for a
 portfolio/
 ├── index.html        # main page
 ├── styles.css        # all the beautiful styles
-├── assets/           # optional folder for images
+├── assets/           # folder for images
 │   └── photo.jpg
 └── Irene_Liruka_CV.pdf  # downloadable CV
 ```
@@ -34,7 +34,7 @@ portfolio/
 ## 💾 How to Run Locally
 1. Clone this repo:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/portfolio.git
+   git clone https://github.com/birene7426/birene7426.github.io.git portfolio
    ```
 2. Open the folder:
    ```bash
@@ -49,7 +49,7 @@ portfolio/
 - Make it multilingual 🌍.
 
 ## 💖 Credits
-Made with ☕, patience, and enthusiasm by **Irene Liruka**.  
+Made with ☕, patience, and enthusiasm by **Irene Liruka**.
 Hosted proudly on **GitHub Pages**.
 
 > “Libraries are not made; they grow.” – Augustine Birrell
