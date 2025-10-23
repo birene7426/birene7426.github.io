@@ -42,6 +42,49 @@ portfolio/
    ```
 3. Double-click **index.html** to open it in your browser. Done! 🎉
 
+### 🎨 Theme Options (No JavaScript Needed!)
+
+This portfolio comes with **three clean, minimal color themes** — all built using CSS variables only! 🌈
+You can switch themes manually in your `index.html` file — no JavaScript, no extra setup.
+
+#### 🩵 1. Light Blue (Default)
+
+```html
+<body class="theme-blue">
+```
+
+Soft professional blue — calm and trustworthy.
+
+#### 🫒 2. Olive
+
+```html
+<body class="theme-olive">
+```
+
+Earthy and elegant — great for natural, grounded tones.
+
+#### 🌸 3. Soft Rose
+
+```html
+<body class="theme-rose">
+```
+
+Warm and modern — perfect if you want friendly, welcoming vibes.
+
+Each theme updates:
+
+* Accent colors (buttons, headers, links)
+* Background and hover effects
+* Skill + Interest chips 🌟
+
+To preview:
+
+1. Open `index.html` in your editor.
+2. Change the `<body>` class to one of the three above.
+3. Save and refresh your browser.
+
+✨ *No extra setup required — it’s pure HTML + CSS magic!*
+
 ## 🪄 Customization Ideas
 - Swap in your own photo under `assets/`.
 - Change colors in `styles.css`.
